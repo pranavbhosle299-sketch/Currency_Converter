@@ -1,0 +1,111 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    font-family: arial;
+    box-sizing: border-box;
+}
+body{
+    background-color:#f4e4ba;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;    
+}
+.container{
+    background-color: azure;
+    padding: 2rem;
+    border-radius: 1rem;
+    min-height:45vh;
+    min-width: 40vh;
+    margin-bottom:200px;
+}
+header div{
+    text-align: center;
+    font-weight: bold;
+    font-size: 1.4rem;
+    font-style: italic;
+    border-radius: 1rem;
+    padding:0.2rem;
+    color: rgb(17, 17, 17);
+}
+
+main{
+    display: flex;
+    justify-content: center;
+    align-items: center; 
+    margin: 2rem 0 2rem 0;
+}
+.amount{
+    width:100%;
+}
+.amount input{
+    border:none;
+    width:100%;
+    outline:none;
+    border-radius: 0.75rem;
+    border: 1px solid black;
+    height:2.5rem;
+    padding: 0.2rem;
+    font-size: 1.1rem;
+}
+
+.dropdown{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 1.5rem 0 1.5rem 0;
+    width: 100%;
+    gap: 1rem;
+}
+form{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.from,.to{
+    display:flex;
+    /* flex-direction: column; */
+    justify-content: center;
+    align-items: center; 
+    
+}
+.from label,.to label{
+    padding: 0 1rem 0 0;
+    font-size: 1.3rem;
+    color:rgb(76, 75, 71)
+}
+.from img,.to img{
+    height: 2rem;
+    padding: 0 0.1rem 0 0.1rem; 
+}
+.from select,.to select{
+    border: none;
+    font-size: 1rem;
+}
+.info{
+    border-radius: 1rem;
+    width:100%;
+    padding:0.4rem;
+    font-size: 1rem;
+    font-weight: 600;
+    color:rgb(56, 61, 61)
+}
+
+.button{
+    width:100%;
+    
+}
+button{
+    width:100%;
+    padding: 1rem;
+    border-radius: 1.5rem;
+    border:none;
+    background-color: #af4d98;
+    margin-top: 1.5rem;
+    font-size: 1.2rem;
+    color:white;
+    cursor: pointer;
+}
+
